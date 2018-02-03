@@ -24,6 +24,8 @@ Used Loops to get proper UMKC web Login
 
 
 ## Program 2.a find Middle word code and it's result
+Used functions, strings,Arrays and calling that function at the end.Slicing and splitting are also done.
+
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Lab_1_Assignment/Documentation/middle.PNG)
 
 ## Program 2.b find longest word in a sentence and it's result
@@ -33,8 +35,20 @@ Used Loops to get proper UMKC web Login
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Lab_1_Assignment/Documentation/Reverse.PNG)
 
 ## Program 3 to find triplets
-
+Used arrays and three for loops to determine the sum zero
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Lab_1_Assignment/Documentation/triplets.PNG)
 
 ## Program 4 to Compare the student's List
+Lists and regular expressions are being used here
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Lab_1_Assignment/Documentation/compare.PNG)
+
+# Deployment
+All the codes are written in Pycharm IDE added to GitHub through commit.All the related screenshots are placed in Documentation folder.
+
+# Limitation
+Didn't find any limitation in this assignment.
+
+# References
+https://www.codecademy.com
+
+https://www.python.org/
