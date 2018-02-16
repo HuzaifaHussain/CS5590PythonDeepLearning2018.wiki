@@ -39,7 +39,7 @@ Used classes with Oops concept and performed multi inheritance,super call and ca
 ## Task 4 :
  Used Numpy and returned the most repeated number in the list :
 
-Deployment :
+# Deployment :
  All the program codes written in Pycharm 3.6 and made Source code & documentation folders and uploaded  to the Github Account
 
 # Limitation :
