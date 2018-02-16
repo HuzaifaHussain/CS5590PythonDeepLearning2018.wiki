@@ -28,16 +28,20 @@ Calculted the most repeated number in the list using numpy :
 # Implementation
 ## Task 1 
  UMKC Library and book shop with dictionary of all book items with their prices  to get the required books in the mentioned range: 
-![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/Source%20code/task_1.py)
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Source%20code/task1.JPG)
 
 ## Task 2 
 Used Dictionary concept and If-else statements to display and modify the required number:
-
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Source%20code/task2a.JPG)
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Source%20code/task2b.JPG)
 ## Task 3 
 Used classes with Oops concept and performed multi inheritance,super call and called private data member:
-
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Source%20code/task3a.JPG)
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Source%20code/task3b.JPG)
 ## Task 4 
  Used Numpy and returned the most repeated number in the list :
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Source%20code/task4.JPG)
+
 
 # Deployment 
  All the program codes written in Pycharm 3.6 and made Source code & documentation folders and uploaded  to the Github Account
