@@ -27,16 +27,16 @@ Created number of classes and perfomed inheritance & multi inheritance :
 Calculted the most repeated number in the list using numpy : 
 
 # Implementation
-## Task 1 :
+## Task 1 
  UMKC Library and book shop with dictionary of all book items with their prices  to get the required books in the mentioned range: 
 
-## Task 2 :
+## Task 2 
 Used Dictionary concept and If-else statements to display and modify the required number:
 
-## Task 3 :
+## Task 3 
 Used classes with Oops concept and performed multi inheritance,super call and called private data member:
 
-## Task 4 :
+## Task 4 
  Used Numpy and returned the most repeated number in the list :
 
 # Deployment 
