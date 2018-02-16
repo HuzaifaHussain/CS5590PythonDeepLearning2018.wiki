@@ -29,6 +29,7 @@ Calculted the most repeated number in the list using numpy :
 ## Task 1 
  UMKC Library and book shop with dictionary of all book items with their prices  to get the required books in the mentioned range: 
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Source%20code/task_1.py)
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Source%20code/task_1.py)
 ## Task 2 
 Used Dictionary concept and If-else statements to display and modify the required number:
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Source%20code/task_2.py)
