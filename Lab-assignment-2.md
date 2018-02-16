@@ -15,8 +15,7 @@ Pycharm 3.6 with numpy installed
 # Input/Output Screenshot
 ## Task 1  
 shop UMKC with dictionary of all book items with their prices : 
-![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task1.png)
-
+![](CS5590PythonDeepLearning2018/python Lab 2/Source code/task_1.py)
 ## Task 2
 Created a list of contacts and then prompted the user to select the required choice: 
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task2.png)
