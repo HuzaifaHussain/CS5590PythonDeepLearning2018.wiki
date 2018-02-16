@@ -15,17 +15,17 @@ Pycharm 3.6 with numpy installed
 # Input/Output Screenshot
 ## Task 1  
 shop UMKC with dictionary of all book items with their prices : 
-https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task1.png
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task1.png)
 
 ## Task 2
 Created a list of contacts and then prompted the user to select the required choice: 
-https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task2.png
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task2.png)
 ## Task 3
 Created number of classes and perfomed inheritance & multi inheritance : 
-https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task3.png
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task3.png)
 ## Task 4
 Calculted the most repeated number in the list using numpy : 
-https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task4.png
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/python%20Lab%202/Documentation/task4.png)
 # Implementation
 ## Task 1 
  UMKC Library and book shop with dictionary of all book items with their prices  to get the required books in the mentioned range: 
