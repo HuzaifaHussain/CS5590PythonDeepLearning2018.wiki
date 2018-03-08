@@ -20,4 +20,11 @@ Logistic Regression Model :
 Support vector machine classification:
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Python%20Assignment3/Documentations/2s.PNG)
 ## Task 3
+Support Lemmetization : 
+the rough.txt paragraph is as follows :
+Goodwill is the nation’s largest workforce development nonprofit, helping millions of Americans expand their digital skills
+and career opportunities. Google.org is putting $10M and 1,000 Google volunteers behind Goodwill to enable 1.2M opportunity youth,
+ formerly incarcerated and displaced workers, and veterans to access digital skills and career opportunities in all 156 Goodwills
+ across the country over the next 3 years.
+
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Python%20Assignment3/Documentations/3s.PNG)
