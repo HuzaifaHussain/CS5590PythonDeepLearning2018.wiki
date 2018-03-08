@@ -12,3 +12,8 @@ Numpy has randint which has low, high, size(int or tuple of ints) and dtype (int
 Matlab plot and Discriminant analysis has also been used
 # Configuration
 Pycharm 3.6 with mentioned classes installed
+# Input/Output Screenshot
+## Task 1
+Logistic Regression Model : 
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Python%20Assignment3/Documentations/1s.PNG)
+
