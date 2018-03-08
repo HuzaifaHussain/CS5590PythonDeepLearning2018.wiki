@@ -48,5 +48,7 @@ Felt a bit of difficulty in Lemmetization program as we’ve been introduced to 
 Numpy module has miscellaneous functions to use. 
 # References
 https://scipy.org/
+
 https://python.org/
+
 https://www.codecademy.com
