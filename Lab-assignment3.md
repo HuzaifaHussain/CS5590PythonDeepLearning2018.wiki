@@ -37,3 +37,16 @@ Created a classification algorithm of Logistic Regression and made prediction mo
 ## Task 3
  Appplied Lemmatization on the words of Input file & calculated the biagram frequency:
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/Python%20Assignment3/Documentations/3.PNG)
+## Task 4
+Accuracy change is studied by changing the value of K:
+We can also explain this by using program of kNeighboursClassifier by importing from sklearn and making Iris datasets of smaller and bigger values  but the theoretical explanation can be given by:  
+                         As we know the value of K can be varied from smaller to bigger integers, let’s assume there is a boundary of decision and it’s shape is controlled by ‘k’, when we enter the very small value of k suppose 1, we are inturn making the prediction region less and blinding the classifier but it works perfectly fine for better variance of the boundary and low bias. Now when we enter the large value of k as 50, the accuracy decreases because accuracy is inversely proportional to the value of k.
+# Deployment
+All the program codes written in Pycharm 3.6 and made Source code & documentation folders and uploaded  to the Github Account
+# Limitation
+Felt a bit of difficulty in Lemmetization program as we’ve been introduced to new concept of nltk
+Numpy module has miscellaneous functions to use. 
+# References
+https://scipy.org/
+https://python.org/
+https://www.codecademy.com
