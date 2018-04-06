@@ -13,10 +13,12 @@ Taking sepal length on x axis and petal length on y axis and using it as a train
 Here the Iris datasets has 3 rows, i.e.
 Sepal length
 Petal length
-Virginia/Versicolor
+Virginica/Versicolor
 # Parameters
 Weight and bias
 Epoch and Learning rate
 # Discussion
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL/Documentation/Capture.PNG)
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL/Documentation/2.PNG)
+# Conclusion
+Here we have studied the concept of iris dataset logistic regression and implemented it along with that hyperparameter is varied according to the requirement and observed the change in accuracy of the training set.
