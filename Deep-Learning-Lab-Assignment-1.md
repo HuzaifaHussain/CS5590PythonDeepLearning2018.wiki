@@ -1,0 +1,11 @@
+# Author
+by Huzaifa Hussain
+# Introduction
+One of the most used probabilistic classification model is Logistic Regression model that operates over real-valued vector inputs. It allows us to use more than two possible output categories.
+# Objectives
+To use and modify the hyperparameters and evalaute the outputs.
+To find output through many different input variables.
+# Approach
+Taking sepal length on x axis and petal length on y axis and using it as a training by logistic regression which gives us a output in the form of binary form zero's and one's.
+# Workflow
+![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL/Documentation/1.PNG)
