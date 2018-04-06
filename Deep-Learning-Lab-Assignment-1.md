@@ -22,7 +22,7 @@ Virginica/Versicolor
 Weight and bias
 
 Epoch and Learning rate
-# Discussion
+# Evaluation & Discussion
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL/Documentation/Capture.PNG)
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL/Documentation/2.PNG)
 # Conclusion
