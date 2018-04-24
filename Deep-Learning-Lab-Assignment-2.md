@@ -23,4 +23,6 @@ Learning rate, weight and bias
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL%20LAB%202/Documentation/3.PNG)
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL%20LAB%202/Documentation/4.PNG)
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL%20LAB%202/Documentation/5.PNG)
+
+# Output
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL%20LAB%202/Documentation/6.PNG)
