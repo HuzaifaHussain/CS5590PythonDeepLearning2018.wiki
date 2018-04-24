@@ -26,3 +26,5 @@ Learning rate, weight and bias
 
 # Output
 ![](https://github.com/HuzaifaHussain/CS5590PythonDeepLearning2018/blob/master/DL%20LAB%202/Documentation/6.PNG)
+# Conclusion
+Training metrics are not flat as we are using compact batch sizes.
